@@ -1,0 +1,11 @@
+queue = []
+queue.append(2)
+print(queue)
+queue.append(5)
+print(queue)
+queue.append(3)
+print(queue)
+queue.pop(0)
+print(queue)
+queue.pop(0)
+print(queue)

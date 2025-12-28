@@ -1,0 +1,458 @@
+Software is a set of instructions, data or programs used to operate computers and execute specific tasks.
+A programming language is a computer language that is used by programmers (developers) to communicate with computers. It is a set of instructions written in any specific language ( C, C++, Java, Python) to perform a specific task.
+
+					OOPS Concepts
+1. Class:
+ - User defined datatype
+ - provides blueprint that describes structure and behaviour of a set of similar objects.
+ - Attributes are public by default
+ - Once class is created, we can create any no.of objects
+eg. 
+  class Student:
+	def __init__(self,rno,name,course):
+		self.rno = rno
+		self.name = name
+		self.course = course
+	def showData(self):
+		print("Roll number:",self.rno)
+		print("Name:",self.name)
+		print("Course:",self.course)
+
+The __init__() function is called automatically every time the class is being used to create a new object.
+The self parameter is a reference to the current instance of the class, and is used to access variables that belongs to the class.
+
+2. Object:
+ - An object is an instance of a class. 
+ - An object consists of : 
+	State: attributes of an object. 
+        Behavior: methods of an object. 
+        Identity: unique name to an object and enables one object to interact with other objects.
+ - Every object in the class has its own set of values.
+ - class is a logical structure where as object is a physical actuallity
+
+eg. 
+class Student:
+	def __init__(self,rno,name,course):
+		self.rno = rno
+		self.name = name
+		self.course = course
+	def showData(self):
+		print("Roll number:",self.rno)
+		print("Name:",self.name)
+		print("Course:",self.course)
+
+std1 = Student(1,'chp','python')
+std2 = Student(2,'rajesh','python')
+std1.showData()
+std2.showData()
+
+3. Data Abstraction and Encapsulation:
+ - DA refers to the process by which data and functions are defined in such a way that only essential details are revealed and the implementation details are hidden.
+ - DA focuses on separation of interface and implementation of a program.
+ eg.  withdrawing money from ATM: We insert the ATM card and follow certain steps to withdraw money. We just ensure that we collect correct amount of cash and correct amount gets deducted from the balance. We need not know the internal working of the ATM to withdraw money. 
+Here, the internal working of the ATM is abstracted from the end-users.
+
+ - In OOP languages, classes provide public methods to provide functionality of the object
+ or to manipulate object's dat outside the class without 
+knowing the implementation details of the class or that method.
+ 
+ - Encapsulation is the technique of packing data and functions into a single component(class) to hide implemenation details of a class from user.
+ - restrict certain parts of the code from directly accessing sensitive data like locking mobile.
+ - Encapsulation allows the prevention of data access by a method which is not inside the class. This ensures data integrity of the object.
+ - Encapsulation provides 3 access levels:
+    	- public(low-level data protection): any data or method can be accessed by any function beloging to any class
+ 	- protected: accessed by the same class or class that is inherited by the class
+	- private(high level data protection): accessed by same class where it is declared.
+
+4. Method and Message Passing:
+ - A method is a function associated with a class.
+ - defines operations that the object can execute when it receives a message.
+ - method of the class can access and manipulate the data stored in an instance of the class.
+ - 2 obj. can communicate with each other through messages.
+ - An obj. asks another obj. to invoke one of its method by sending it a message.
+ - The msg's  that are sent to other objects consist of 3 aspects:
+	receiver obj., name of the method to invoke and parameters to be used with the method.
+5. Inheritance:
+ - In which a new class is created from an existing class.
+ - New class known as subclass or child class, contains all the attributes and methods of parent class(existing class from which new class is created)
+ - is-a realtion as it generates a hierarchy.
+ - when a derived class receives a mesg. to execute  a method, it finds the method in its own class.
+   If it finds the method, it simply executes,
+   if not, it searches for that method in its superclass.
+ - advantage => reuse fo code.
+       
+6. Polymorphism:
+ - refers to having several different forms.
+ - It is related to methods.
+ - It enables programmers to assign different meaning or usage to a method in different contexts
+ - It can be used with inheritance. here no.of subclasses is defined which have methods of same name.
+ - Polymorphism can be applied to operators.
+   eg. if a= 2 , b=3 then a+b =5.
+        a = ch b = p then a+b = chp.
+
+7. Containership(Composition):
+ - It is the ability of a class to contain object(s) of 1 or more classes as memeber data.
+ - has-a relationship.
+ - An object can be composed of other objects and thus has-a relationship.
+ eg. car has a wheel,brake,gears etc.
+
+8. Reusability:
+ - developing codes that can be reused either in same program or different programs.
+ - achieved by inheritance, containership and polymophism.
+
+9. Delegation:
+ - Delegation means that one object is dependent on another object to provide functionalities.
+ - In this more than one object is involved in handling a request. The object that receives the request for a service, delegates it to another object called its delegate.
+---------------------------------------------------------------------------------------------------------------
+				OOPS Advantages
+Elimination of redundant code through inheritance (by extending existing classes).
+Higher productivity and reduced development time due to reusability of the existing modules.
+Secure programs as data cannot be modified or accessed by any code outside the class.
+Real world objects in the problem domain can be easily mapped to objects in the program.
+A program can be easily divided into parts based on objects.
+The data-centred design approach captures more details of a model in a form that can be easily implemented. Programs designed using 00P are expandable as they can be easily upgraded from small to large systems. Message passing between objects simplifies the interface descriptions with external systems.
+Software complexity becomes easily manageable.
+With polymorphism, behaviour of functions, operators, or objects may Vary depending upon the circumstances. Data abstraction and encapsulation hides implementation details from the external world and provides it a clearly defined interface.
+enables programmers to write easily extendable and maintainable programs.
+                              OOPS Disadvantages
+Requires more skills to learn and implement the concepts.
+Beneficial only for large and complicated programs.
+Programmers must have a good command in software engineering and programming methodology.
+
+ ----------------------------------------------------------------------------------------------
+ 					Applications of OOPS
+•	Designing user interfaces such as work screens. menus, windows, and so on
+•	Real-time systems
+        Developing games
+        Computer animation
+•	Simulation and modelling
+•	Compiler design
+•	Client server system
+•	Object oriented databases
+•	Object oriented distributed database
+•	Artificial intelligence—expert systems and neural networks
+•	Parallel programming
+•	Decision control systems
+•	Office automation systems
+•	Networks for programming routers. firewalls. and other devices
+•	Computer-aided design (CAD) systems
+        Computer aided manufacturing (CAM) systems.
+--------------------------------------------------------------------------------------------------------------------------
+				Comparision with other languages
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+					Features of Python
+Python is a powerful language with combination of performance and features that makes programming fun and easy
+It is consistently improved by a community of users who have always strived hard to take it to the next level.
+It has following features:
+1. Simple: 
+	- simple & small language.
+	- reading a program written in python feels almost like reading english
+ 	- allows programmer to concentrate on solution to a problem rather than on language.
+2. Easy to learn:
+	- python program is clearly defined and easily readable
+	- structure of the program is very simple
+	- uses a few keywords and clearly defined syntax
+3. Versatile:
+	- supports a wide range of applications from simple text processing to WWW browsers
+	  to games
+4. Free & Opensource:
+	- one can freely distribure and read the source code, edit it and even use to write new programs.
+5. High level 
+	- programmers need not worry about low level details like memory management etc.
+	- programmers can concentrate on the solution to the problem.
+6. Interactive:
+	- Interactive mode allows interactive testing and debugging of pieces of code
+	- Programmers can directly interact with the interpreter at python prompt to write programs.
+7. Portable:
+	- Programs behave the same on a wide variety of hardware platforms.
+	- source code is converted into byte code and then translated to machine language leads to portability.
+	- Programs work on any of the operating system like linuX,windows,Mac etc.
+8. Object Oriented:
+	- Supports OO style of programming.
+	- Simple language for implementing OO Concepts compared to C++,Java
+9. Interpreted:
+	- Python is processed at run time by the interpreter.
+	- no need of compiler to run the program.
+10. Dynamic:
+	- Python executes dynamically.
+11. Extensible 
+	- Since Python is an open source software, anyone can add low-level modules to the Python interpreter. 
+	- These modules enable programmers to add to or customize their tools to work more efficiently. 
+	- Moreover, if you want a piece of code not to be accessible for everyone. 
+          then you can even code that part of your program in C or C++ and then use them 
+          from your Python program.
+12. Embeddable:
+	- Programmers can embed Python within their C, C++, COM, ActiveX, CORBA. and Java programs to give 'scripting' capabilities for users.
+13. Extensive Libraries 
+	- Python has a huge library that is easily portable across different platforms. 
+	- These library functions are compatible on UNIX. Windows, Macintosh, etc. and allows programmers to perform a wide range of applications varying from text processing, maintaining databases, to GUI programming.
+
+14. Easy Maintenance:
+	- Code written in Python is easy to maintain.
+15. Secure:
+	- The Python language environment is secure from tampering.
+	- Modules can be distributed to prevent altering the source code. 
+16. Robust:
+	- Python programmers cannot manipulate memory directly. 
+	- errors are raised as exceptions that can be catch and handled by the program code. 
+ 	- For every syntactical mistake, a simple and easy to interpret message is displayed.
+17. Multi-threaded:
+	- executing more than one process of a program simultaneously. 
+        - It also allows programmers to perform process management tasks.
+18. Garbage Collection:
+	- The Python run-time environment handles garbage collection of all Python objects. 
+	- For this a reference counter is maintained to assure that no object that is currently in use is deleted. 
+        - An object that is no longer in use or gone out of scope eligible for garbage collection.
+-----------------------------------------------------------------------------------------------------------------------------------
+				Limitations of Python
+1. Parallel processing can be done but not as elegantly in languages like JavaScript
+2. Being an interpreted language. Python is slow as compared to C/C++. 
+3. Python is not a very good choice for those developing a high-graphic 3d game that takes up a lot of CPU.
+4. As of now, there are few users of Python as compared to those using C, C++ or Java.
+5. It lacks true multiprocessor support.
+6. Python is slower than C or C++ when it comes to computation of heavy tasks and desktop applications.
+7. It is difficult to pack up a big Python application into a single executable file. This makes it difficult to distribute Python to non-technical users.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+				History & Future
+History: 
+Python was developed by Guido van Rossum in late 80's and early 90's National 	Research
+institute for Mathematics and computer science in the Netherlands as a successor to ABC programming language.
+Python 2.0 was released on 16 October 2000 includes list comprehesions.
+Python 3.0 was released on 3 December 2008.
+
+Future:
+The strength of Python can be understood from the fact that this programming language is the
+most preferred language of companies, such as Nokia, Google, and YouTube, as well as NASA for its easy syntax. 
+Python has a bright future ahead of it supported by a huge community of OS developers. 
+The support for multiple programming paradigms including 
+	object-oriented Python programming, functional Python programming,and 
+parallel programming models makes it an ideal choice for the programmers
+Python is amongst the top five most preferred languages in academics as well industry.
+Python is a high-speed dynamic language. Therefore, it works well in applications like photo development
+And has been embedded in programs such as GIMP and Paint Shop Pro.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+				Applications of Python
+since its origin in 1989, python has grown to become part of 
+web based, desktop based, graphic design, scientific and computational applications.
+
+3D Software: 3D software like Maya uses python for automating small user tasks,
+for doing more complex integration such as databases and asset management systems.
+
+Web development: Python provides good integration with database	.
+eg. Quora has a lot of code written in python. Odoo, a business application, Google App engine are some 
+popular web applicatons based on python
+	for web development, python frameworks like Django, Pyramid and Flask provides libraries and modules
+which simplifies content management, interaction with databases and interfacing with different interet
+protocols such as HTTP,SMTP,SML,FTP and POP.
+
+GUI-based applications: Simple syntax. modular architecture, rich text processing tools and the ability to work on multiple operating systems makes Python a preferred choice for desktop-based applications. 
+For this, Python has various GUI Tools like wxPython, PyQt or PyGtk which help developers create
+highly functional Graphical User Interface (GUI) including.
+
+Image processing and graphic design application: Python is used to make 2D imaging 
+softwrae such as Inkscape, GIMP, Paint Shop Pro. It is also used to make animation packages like Blender.
+
+Scientific and Computational applications: Features like high speed, productivity, and availability of tools, such as 
+Scientific Python and NumericPython, have made Python a preferred language to perform 
+computation and processing of scientific data. 3D modeling software, such as FreeCAD
+
+Prototyping: Python is easy to learn and open source language. It is widely used for 
+prototype development. Moreover agility, extensible and scalability of code written in python
+supports faster development from initial prototype.
+Network Programming: Python is used for network programming as it has easy to use socket interface, functions
+for email processsing and support for FTP,IMAP and other protocols.
+Teaching: Python is a perfect language for teaching programming skills at the introductory as well as advanced level.
+
+---------------------------------------------------------------------------------------------------------------------------------------
+				Literal Constants
+The value of the literal constants can be used directly in programs.
+eg. 7, 3.9,'A','Hello'
+The number 7 represents 7 itself. Moreover it is constant because its value can't be changed.
+
+1. Numbers: It refers to numeric value.
+	- whole numbers referred as integers. 
+		eg. 5
+	- Bigger whole numbers referred as long integers. Suffix must be 'l' or 'L'
+		eg. 53684422L
+	- Decimal numbers like 3.23 are termed as floating point numbers.
+	- numbers like 3+4j are complex numbers.
+Although floating point numbers stores large values, it have some issues.
+• The Arithmetic Overflow Problem: When you multiply two very large floating point numbers 
+you may get an arithmetic overflow. 
+Arithmetic overflows a condition that occurs when a calculated result is too large in magnitude to be represented. 
+eg. multiply 2.7e200 and 4.3e200. You will get result as inf.
+• The Arithmetic Underflow Problem: You can get an arithmetic underflow while doing division
+ of two floating point number. 
+Arithmetic underflow is a condition that occurs when a calculated result is too small in magnitude to be represented. 
+eg. divide 3.0e-400 and 15.0e200. You will get the moult as 0.0. The value 0.0 indicates that there was an arithmetic underflow in the result.
+• Loss of Precision Problem: When you divide 1/3 you know that the results is .33333331., 
+where 3 is repeated infinitely. 
+Since any floating-point number has a limited precision and range, the result is just an approximation of the true value.
+• Python automatically displays a rounded result to keep the number of digits displayed 
+manageable. For most applications, this slight loss in accuracy is of no practical concern but in scientific computing and other applications in which precise calculations are required, it may be a big issue.
+
+
+format() function:
+ - to produces a numeric string of a floating point value rounded to a specific number of decimal places.
+eg. without using format()
+float(16/(float(3)))
+5.333333333
+
+using format()
+format(float(16/(float(3))),'.2f')
+'5.33'
+
+Some operations on floor division(//) and modulo(%) operator.
+print(10 / 3)#3.3333333
+print(10 // 3)#3
+print(10 // 3.0)#3.0
+print(-10 / 3) #-3.3333333
+print(-10 // 3) #-4
+
+print(11 % 5) #1
+print(-11 % -5) #-1
+
+Exponential:
+print(2 ** 3) #8
+
+2. Strings: It is a group of characters.
+eg.
+print('Hello') #Hello
+print("Hello") #Hello
+print(''' Good Morning. "Welcome to python" ''') #Good Morning. "Welcome to python"
+
+Escape Sequences: Some characters can't be inculde directly in a string. Those must be escaped by placing a backslash before them.
+eg.
+print("\\")#\
+print("\'")#'
+print("	"")#"
+print("Hello\aWorld")#gives sound
+print("Hello\fWorld")# Hello
+                     #     World
+print("Hello \n World")# Hello
+                        # World
+print("Hello \t World")# Hello  world
+
+Formating String:
+print(format("Welcome",'>30'))#right justification
+print(format("Welcome",'<10'))#left justification
+print(format("Welcome",'^30'))#centre allignment
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+				Variable & Identifiers
+Variables are examples of identifiers. Identifiers as the name suggests, are names given to identify something.
+Variables are reserved memory locations that stores values.
+Every variable is assigned a name which can be used to refer to the value later in the program.
+This something can be a variable, function, class, module, or other object. For naming any identifier, there are some basic rules that you must follow. These rules are:
+•	The first character of an identifier must be an underscore ('_') or a letter (upper or lowercase).
+•	The rest of the identifier name can be underscores ('_'), letters (upper or lowercase), or digits (0-9).
+•	Identifier names are case-sensitive. For example, myvar and myVar are not the same.
+•	Punctuation characters such as @, $, and % are not allowed within identifiers.
+
+Multiple assigments:
+
+a = b = 10 # 10 is assigned to both a and b.
+a,b = 10,20 # 10 is assigned to a and 20 is assigned to b.
+
+Reserved  Words:
+ - Reserved words or keyword have some predefined meaning. 
+ - Those can't be used as identifiers.
+and	assert	break	class	continue	def	del	elif	else	except
+exec	finally	for	from	global	        if	import	in	is	lambda
+not	or	pass	print	raise	      return	try	while	with	yield
+
+-------------------------------------------------------------------------------------------------------
+				Basic Datatypes in Python
+
+Variable can store a variety of data referes to datatype.
+It indicates what type of value can be stored in a variable.
+boolean
+integer
+floating-point
+string
+complex number
+--------------------------------------------------------------------------------------------------------
+					Expressions
+An expression is any legal combination of symbols (like variables, constants and operators)
+that represents a value. 
+Every language has Its own set of rules that define whether an expression is valid or invalid
+in that language. 
+In Python, an expression must have at least one operand (variable or constant) and can have 
+one or more operators. 
+On evaluating an expression, we get a value.
+
+Operand is the value on which operator is applied. These operators use constants and variables
+to form an expression. 
+A * B + C - 5 is an example of an expression. where, +,- and * are operators; A, B and C are 
+variables: and 5 is a constant. 
+When an expression has more than one operator then the expression is evaluated using the 
+operator precedence.
+
+Types of Expressions:
+Python supports different types of expressions that can be classified as follows.
+Based on the position of operators in an expression, These type of expressions include:
+•	Infix Expression: It is the most commonly used type of expression in which the
+ operator is placed between the operands
+eg a = b - c
+•	Prefix Expression: In this type of expressions, the operator is placed before the 
+operands. 
+eg. a = -bc
+•	Postfix Expression: In this type expression, the operator is placed after the operands
+eg. a= bc-
+Prefix and postfix expressions are usually used in computers and can be easily evaluated 
+using stacks.
+
+Based on the data type of the result obtained on evaluating an expression: 
+These type of expressions include:
+Constant Expression: One that involves only constants. Example: 8 + 9 - 2
+Integral Expression: One that produces an integer result after evaluating the expression. 
+eg.
+a = 18
+b = 5
+c = a+b
+Floating Point Expressions: One that produces floating point results. 
+eg. a * b / 2
+•	Relational Expressions: One that realms either True or False valise. 
+eg. c = a>b
+Logical Expressions: One that combines two or more relational expressions and returns a value
+as True or False. 
+eg. a>b and y! =0
+Bitwise Expressions: One that manipulates data at bit level. 
+eg. x = y&z
+Assignment Expressions: One that assigns a value to a variable. 
+eg. c = a+b or c = 10
+------------------------------------------------------------------------------------------------------------------
+				Type Casting
+Type casting is a method used to change the variables/ values declared in a certain data type
+into a different data type to match the operation required to be performed by the code
+snippet. In python, this feature can be accomplished by using constructor functions like int()
+string(), float(), etc. The type casting process’s execution can be performed by using two
+different types of type casting, such as implicit type casting and explicit type casting.
+
+1. Implicit Type casting
+Implicit type conversion is performed automatically by the interpreter, without user 
+intervention. Python automatically converts one data type to another data type. 
+This process doesn’t need any user involvement Python promotes the conversion of lower data 
+type, for example, integer to higher data type says float to avoid data loss. 
+This type of conversion or type casting is called UpCasting.
+
+2. Explicit Type casting
+In Explicit Type conversion, the user or programmer converts the data type of an object to the
+required data type. In Python we use predefined functions like int(), float(), str(), bool()
+etc to perform explicit type conversion.
+
+
+-------------------------------------------------------------------------------------------------------------
+				Operators & Expressions
+				Conditional statements
+				Loops
+------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+ 
