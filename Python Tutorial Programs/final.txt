@@ -1,4 +1,0 @@
-Now the file has more content!
-welcome to filesHello! Welcome to demofile.txt
-This file is for testing purposes.
-Good Luck!
